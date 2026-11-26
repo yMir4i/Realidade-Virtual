@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Realidade Virtual — Plataforma Educativa</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="ambient-bg"></div>
+
+  <div class="thanks-bg" aria-hidden="true">
+    <span class="tb-horizon"></span>
+    <span class="tb-ring tb-ring-1"></span>
+    <span class="tb-ring tb-ring-2"></span>
+    <div class="tb-cubes"><span class="tb-orb" style="--t:80s;--ph:0.0;--yo:.25;--ax:45vw;--ay:44vh"><span class="tb-orb-y"><span class="tb-cube" style="--s:70px;--d:22s;--f:7s;--dl:0s"><i class="face f1"></i><i class="face f2"></i><i class="face f3"></i><i class="face f4"></i><i class="face f5"></i><i class="face f6"></i></span></span></span><span class="tb-orb" style="--t:64s;--ph:0.2;--yo:.75;--ax:40vw;--ay:38vh"><span class="tb-orb-y"><span class="tb-cube" style="--s:46px;--d:17s;--f:6s;--dl:-2s"><i class="face f1"></i><i class="face f2"></i><i class="face f3"></i><i class="face f4"></i><i class="face f5"></i><i class="face f6"></i></span></span></span><span class="tb-orb" style="--t:96s;--ph:0.45;--yo:.25;--ax:45vw;--ay:44vh"><span class="tb-orb-y"><span class="tb-cube" style="--s:90px;--d:28s;--f:9s;--dl:-4s"><i class="face f1"></i><i class="face f2"></i><i class="face f3"></i><i class="face f4"></i><i class="face f5"></i><i class="face f6"></i></span></span></span><span class="tb-orb" style="--t:56s;--ph:0.65;--yo:.75;--ax:45vw;--ay:44vh"><span class="tb-orb-y"><span class="tb-cube" style="--s:38px;--d:15s;--f:5s;--dl:-1s"><i class="face f1"></i><i class="face f2"></i><i class="face f3"></i><i class="face f4"></i><i class="face f5"></i><i class="face f6"></i></span></span></span><span class="tb-orb" style="--t:72s;--ph:0.85;--yo:.25;--ax:40vw;--ay:38vh"><span class="tb-orb-y"><span class="tb-cube" style="--s:54px;--d:20s;--f:8s;--dl:-3s"><i class="face f1"></i><i class="face f2"></i><i class="face f3"></i><i class="face f4"></i><i class="face f5"></i><i class="face f6"></i></span></span></span></div>
+    <span class="tb-floor"></span>
+    <div class="tb-particles"><span style="--x:4%;--s:3px;--d:11s;--dl:0s"></span><span style="--x:11%;--s:2px;--d:14s;--dl:-4s"></span><span style="--x:19%;--s:4px;--d:12s;--dl:-7s"></span><span style="--x:27%;--s:2px;--d:16s;--dl:-2s"></span><span style="--x:35%;--s:3px;--d:10s;--dl:-6s"></span><span style="--x:43%;--s:2px;--d:15s;--dl:-9s"></span><span style="--x:51%;--s:4px;--d:13s;--dl:-3s"></span><span style="--x:59%;--s:2px;--d:12s;--dl:-8s"></span><span style="--x:66%;--s:3px;--d:17s;--dl:-1s"></span><span style="--x:73%;--s:2px;--d:11s;--dl:-5s"></span><span style="--x:81%;--s:4px;--d:14s;--dl:-10s"></span><span style="--x:88%;--s:2px;--d:13s;--dl:-2s"></span><span style="--x:94%;--s:3px;--d:16s;--dl:-7s"></span><span style="--x:48%;--s:2px;--d:18s;--dl:-12s"></span></div>
+    <span class="tb-scan"></span>
+    <!-- elementos extras de VR: circulam pelas bordas da tela, longe do texto -->
+    <div class="tb-deco">
+      <span class="tb-hud tb-hud-tl"></span><span class="tb-hud tb-hud-tr"></span>
+      <span class="tb-hud tb-hud-bl"></span><span class="tb-hud tb-hud-br"></span>
+      <span class="tb-orb" style="--t:36s;--ph:0.0;--yo:.25;--ax:45vw;--ay:44vh"><span class="tb-orb-y"><svg class="tb-item tb-controller" viewBox="0 0 60 100" style="--w:58px;--r:-18deg;--d:7s;--dl:0s"><circle cx="30" cy="22" r="18"/><circle cx="30" cy="22" r="3"/><path d="M17 36C14 52 16 78 22 92C26 98 34 98 38 92C44 78 46 52 43 36"/><circle cx="30" cy="56" r="5"/><path d="M42 62q5 8 0 18"/></svg></span></span>
+      <span class="tb-orb" style="--t:36s;--ph:0.5;--yo:.75;--ax:45vw;--ay:44vh"><span class="tb-orb-y"><svg class="tb-item tb-controller" viewBox="0 0 60 100" style="--w:58px;--r:18deg;--d:8s;--dl:-3s;scale:-1 1"><circle cx="30" cy="22" r="18"/><circle cx="30" cy="22" r="3"/><path d="M17 36C14 52 16 78 22 92C26 98 34 98 38 92C44 78 46 52 43 36"/><circle cx="30" cy="56" r="5"/><path d="M42 62q5 8 0 18"/></svg></span></span>
+      <span class="tb-orb" style="--t:44s;--ph:0.2;--yo:.25;--ax:40vw;--ay:38vh"><span class="tb-orb-y"><svg class="tb-item tb-mini" viewBox="0 0 200 120" style="--w:96px;--r:-8deg;--d:9s;--dl:-2s"><use href="#vr-headset-t"/></svg></span></span>
+      <span class="tb-orb" style="--t:44s;--ph:0.7;--yo:.75;--ax:40vw;--ay:38vh"><span class="tb-orb-y"><svg class="tb-item tb-mini" viewBox="0 0 200 120" style="--w:84px;--r:10deg;--d:10s;--dl:-5s"><use href="#vr-headset-t"/></svg></span></span>
+      <span class="tb-orb" style="--t:52s;--ph:0.35;--yo:.25;--ax:45vw;--ay:44vh"><span class="tb-orb-y"><svg class="tb-item tb-globe" viewBox="0 0 100 100" style="--w:84px;--r:0deg;--d:8s;--dl:-1s"><circle cx="50" cy="50" r="46"/><ellipse cx="50" cy="50" rx="46" ry="12"/><ellipse class="mer" cx="50" cy="50" rx="46" ry="46" style="--md:0s"/><ellipse class="mer" cx="50" cy="50" rx="46" ry="46" style="--md:-2s"/><ellipse class="mer" cx="50" cy="50" rx="46" ry="46" style="--md:-4s"/></svg></span></span>
+      <span class="tb-orb" style="--t:40s;--ph:0.85;--yo:.25;--ax:40vw;--ay:38vh"><span class="tb-orb-y"><svg class="tb-item tb-reticle" viewBox="0 0 100 100" style="--w:64px;--r:0deg;--d:6s;--dl:0s"><circle cx="50" cy="50" r="30"/><circle cx="50" cy="50" r="3"/><path d="M50 4v22M50 74v22M4 50h22M74 50h22"/></svg></span></span>
+      <span class="tb-orb" style="--t:30s;--ph:0.1;--yo:.25;--ax:45vw;--ay:44vh"><span class="tb-orb-y"><svg class="tb-item tb-hex" viewBox="0 0 100 100" style="--w:46px;--r:0deg;--d:7s;--dl:-1s"><polygon points="50,4 90,27 90,73 50,96 10,73 10,27"/><polygon points="50,28 70,39 70,61 50,72 30,61 30,39"/></svg></span></span>
+      <span class="tb-orb" style="--t:30s;--ph:0.6;--yo:.75;--ax:45vw;--ay:44vh"><span class="tb-orb-y"><svg class="tb-item tb-hex" viewBox="0 0 100 100" style="--w:34px;--r:0deg;--d:9s;--dl:-4s"><polygon points="50,4 90,27 90,73 50,96 10,73 10,27"/></svg></span></span>
+      <span class="tb-orb" style="--t:34s;--ph:0.9;--yo:.25;--ax:40vw;--ay:38vh"><span class="tb-orb-y"><svg class="tb-item tb-hex" viewBox="0 0 100 100" style="--w:30px;--r:0deg;--d:6s;--dl:-2s"><polygon points="50,4 90,27 90,73 50,96 10,73 10,27"/></svg></span></span>
+      <span class="tb-orb" style="--t:48s;--ph:0.05;--yo:.25;--ax:45vw;--ay:44vh"><span class="tb-orb-y"><span class="tb-item tb-label" style="--d:3.2s;--dl:0s">360°</span></span></span>
+      <span class="tb-orb" style="--t:48s;--ph:0.3;--yo:.75;--ax:40vw;--ay:38vh"><span class="tb-orb-y"><span class="tb-item tb-label" style="--d:3.8s;--dl:-1s">6DoF</span></span></span>
+      <span class="tb-orb" style="--t:48s;--ph:0.55;--yo:.25;--ax:45vw;--ay:44vh"><span class="tb-orb-y"><span class="tb-item tb-label" style="--d:4.2s;--dl:-2s">FOV 110°</span></span></span>
+      <span class="tb-orb" style="--t:48s;--ph:0.8;--yo:.75;--ax:40vw;--ay:38vh"><span class="tb-orb-y"><span class="tb-item tb-label" style="--d:3.5s;--dl:-1.5s">90 FPS</span></span></span>
+    </div>
+  </div>
+
+  <div class="app-container">
+    <!-- CABEÇALHO -->
+    <header>
+      <div class="header-left">
+        <div class="brand" id="brand-home" title="Voltar ao Início">
+          <svg width="42" height="26" viewBox="0 0 64 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="vrGrad" x1="0" y1="0" x2="64" y2="36" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#22d3ee"/>
+                <stop offset="100%" stop-color="#a855f7"/>
+              </linearGradient>
+            </defs>
+            <path d="M18 6C10.268 6 4 11.373 4 18C4 24.627 10.268 30 18 30C24.5 30 28.5 24.5 32 18C35.5 11.5 39.5 6 46 6C53.732 6 60 11.373 60 18C60 24.627 53.732 30 46 30C39.5 30 35.5 24.5 32 18C28.5 11.5 24.5 6 18 6Z" stroke="url(#vrGrad)" stroke-width="4.5" stroke-linecap="round"/>
+          </svg>
+          <span class="brand-text">VR</span>
+        </div>
+        <button class="theme-toggle-btn" id="theme-toggle" aria-label="Alternar tema">
+          <span id="theme-label">TEMA CLARO</span>
+        </button>
+      </div>
+
+      <div class="top-pill-bar">
+        <span class="nav-status" id="header-status">INÍCIO</span>
+      </div>
+    </header>
+
+    <!-- TELA 1: HOME -->
+    <main id="screen-home" class="screen active">
+      <section class="hero-left">
+        <div class="hero-badge">
+          <span class="dot"></span>
+          <span>AMBIENTE IMERSIVO • EDUCAÇÃO VR</span>
+        </div>
+        <h1 class="hero-title">REALIDADE<br>VIRTUAL</h1>
+        <p class="hero-subtitle">Afinal, o que é a realidade virtual?</p>
+
+        <!-- ELEMENTOS EXTRAS DA HOME -->
+        <p class="hero-lead">Explore, em 4 módulos interativos, como a tecnologia imersiva funciona e por que ela está transformando a forma de aprender e treinar.</p>
+
+        <div class="hero-features">
+          <div class="feature-chip">
+            <span class="feature-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9a3 3 0 0 1 3-3h12a3 3 0 0 1 3 3v6a3 3 0 0 1-3 3h-3l-2-3h-4l-2 3H6a3 3 0 0 1-3-3V9z"/><circle cx="8" cy="12" r="1.2"/><circle cx="16" cy="12" r="1.2"/></svg>
+            </span>
+            <span class="feature-text"><strong>Hardware</strong><small>Óculos e controles</small></span>
+          </div>
+          <div class="feature-chip">
+            <span class="feature-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/></svg>
+            </span>
+            <span class="feature-text"><strong>Sensores</strong><small>Movimento e posição</small></span>
+          </div>
+          <div class="feature-chip">
+            <span class="feature-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 5l-4 14"/></svg>
+            </span>
+            <span class="feature-text"><strong>Software</strong><small>Mundos 3D</small></span>
+          </div>
+        </div>
+
+        <div class="hero-stats">
+          <div class="stat-item"><span class="stat-num">4</span><span class="stat-label">Módulos</span></div>
+          <span class="stat-divider"></span>
+          <div class="stat-item"><span class="stat-num">7</span><span class="stat-label">Slides</span></div>
+          <span class="stat-divider"></span>
+          <div class="stat-item"><span class="stat-num">360°</span><span class="stat-label">Imersão</span></div>
+        </div>
+      </section>
+
+      <section class="hero-right">
+        <div class="orbital-portal">
+          <div class="ring-dashed"></div>
+          <div class="ring-arcs"></div>
+          <div class="ring-inner-disc"></div>
+          <div class="ring-glow-pulse"></div>
+          <div class="orbit-track"><span class="orbit-dot"></span></div>
+          <div class="orbit-track orbit-track-2"><span class="orbit-dot orbit-dot-purple"></span></div>
+
+          <div class="orbit3d" aria-hidden="true">
+            <span class="orbit-node orbit-a c1" data-orbit="a"><span class="lbl">◈ HARDWARE</span></span>
+            <span class="orbit-node orbit-a c2" data-orbit="a"><span class="lbl">◈ SENSORES</span></span>
+            <span class="orbit-node orbit-a c3" data-orbit="a"><span class="lbl">◈ SOFTWARE</span></span>
+            <span class="orbit-node orbit-a c1" data-orbit="a"><span class="lbl">◈ MEDICINA</span></span>
+            <span class="orbit-node orbit-a c2" data-orbit="a"><span class="lbl">◈ ROI</span></span>
+            <span class="orbit-node orbit-a c3" data-orbit="a"><span class="lbl">◈ CYBERSICKNESS</span></span>
+            <span class="orbit-node orbit-b c2" data-orbit="b"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9L12 3zM12 12l8-4.5M12 12v9M12 12L4 7.5"/></svg><span class="lbl">IMERSÃO</span></span>
+            <span class="orbit-node orbit-b c3" data-orbit="b"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9h12a3 3 0 0 1 3 3v2a3 3 0 0 1-5 2l-1-1H9l-1 1a3 3 0 0 1-5-2v-2a3 3 0 0 1 3-3zM8 11v3M6.5 12.5h3"/></svg><span class="lbl">SIMULAÇÃO</span></span>
+            <span class="orbit-node orbit-b c1" data-orbit="b"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9l10-5 10 5-10 5L2 9zM6 11.5V16c0 1.5 3 3 6 3s6-1.5 6-3v-4.5"/></svg><span class="lbl">TREINAMENTO</span></span>
+            <span class="orbit-node orbit-b c2" data-orbit="b"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12a7 7 0 0 1 14 0M8.5 12a3.5 3.5 0 0 1 7 0M12 12h.01M12 16v4"/></svg><span class="lbl">ERGONOMIA</span></span>
+            <span class="orbit-node orbit-b c3" data-orbit="b"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg><span class="lbl">CIRURGIA</span></span>
+            <span class="orbit-node orbit-a c1" data-orbit="a"><span class="lbl">◈ TEMA</span></span>
+            <span class="orbit-node orbit-a c2" data-orbit="a"><span class="lbl">◈ TEMA</span></span>
+            <span class="orbit-node orbit-a c3" data-orbit="a"><span class="lbl">◈ TEMA</span></span>
+            <span class="orbit-node orbit-b c1" data-orbit="b"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg><span class="lbl">TEMA</span></span>
+            <span class="orbit-node orbit-b c2" data-orbit="b"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg><span class="lbl">TEMA</span></span>
+            <span class="orbit-node orbit-b c3" data-orbit="b"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg><span class="lbl">TEMA</span></span>
+          </div>
+          <button class="btn-start-pill" id="btn-start">
+            <span>INICIAR</span>
+            <span>→</span>
+          </button>
+        </div>
+      </section>
+
+      <div class="home-decor" aria-hidden="true">
+        <span class="home-grid"></span>
+        <span class="particle p1"></span><span class="particle p2"></span><span class="particle p3"></span>
+        <span class="particle p4"></span><span class="particle p5"></span><span class="particle p6"></span>
+      </div>
+    </main>
+
+    <!-- TELA 2: CARREGAMENTO 0% A 100% -->
+    <section id="screen-loading" class="screen">
+      <!-- Óculos VR girando 360° durante o carregamento -->
+      <div class="vr-loader" aria-hidden="true">
+        <svg class="vr-defs" width="0" height="0" focusable="false">
+          <defs>
+            <linearGradient id="vrHeadGrad" x1="0" y1="0" x2="200" y2="120" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" style="stop-color:var(--accent-cyan)"/>
+              <stop offset="100%" style="stop-color:var(--accent-purple)"/>
+            </linearGradient>
+            <g id="vr-headset" fill="none" stroke="url(#vrHeadGrad)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M70 24C70 6 130 6 130 24"/>
+              <rect x="4" y="44" width="22" height="32" rx="9"/>
+              <rect x="174" y="44" width="22" height="32" rx="9"/>
+              <path d="M52 24H148A28 28 0 0 1 176 52V70A28 28 0 0 1 148 98H124C118 98 113 87 100 87C87 87 82 98 76 98H52A28 28 0 0 1 24 70V52A28 28 0 0 1 52 24Z"/>
+              <circle cx="64" cy="60" r="19"/>
+              <circle cx="136" cy="60" r="19"/>
+              <circle cx="64" cy="60" r="8"/>
+              <circle cx="136" cy="60" r="8"/>
+              <path d="M100 33v.01"/>
+            </g>
+          </defs>
+        </svg>
+        <div class="vr-scene">
+          <div class="vr-spin">
+            <svg class="vr-layer" viewBox="0 0 200 120" style="--z:-4"><use href="#vr-headset"/></svg>
+            <svg class="vr-layer" viewBox="0 0 200 120" style="--z:-3"><use href="#vr-headset"/></svg>
+            <svg class="vr-layer" viewBox="0 0 200 120" style="--z:-2"><use href="#vr-headset"/></svg>
+            <svg class="vr-layer" viewBox="0 0 200 120" style="--z:-1"><use href="#vr-headset"/></svg>
+            <svg class="vr-layer" viewBox="0 0 200 120" style="--z:0"><use href="#vr-headset"/></svg>
+            <svg class="vr-layer" viewBox="0 0 200 120" style="--z:1"><use href="#vr-headset"/></svg>
+            <svg class="vr-layer" viewBox="0 0 200 120" style="--z:2"><use href="#vr-headset"/></svg>
+            <svg class="vr-layer" viewBox="0 0 200 120" style="--z:3"><use href="#vr-headset"/></svg>
+            <svg class="vr-layer" viewBox="0 0 200 120" style="--z:4"><use href="#vr-headset"/></svg>
+          </div>
+        </div>
+        <div class="vr-floor"></div>
+      </div>
+
+      <div class="loader-percent" id="loader-percent">0%</div>
+      <div class="loader-bar-track">
+        <div class="loader-bar-fill" id="loader-bar-fill"></div>
+      </div>
+      <p class="loader-label">Calibrando ambiente imersivo...</p>
+    </section>
+
+    <!-- TELA 3: MENU DE 4 BLOCOS NOMEADOS -->
+    <section id="screen-menu" class="screen">
+      <div class="menu-header">
+        <div>
+          <h2>MÓDULOS DE EXPLORAÇÃO</h2>
+          <p>Conclua todos os slides de um bloco para desbloquear o próximo.</p>
+        </div>
+        <button class="btn-outline" id="btn-back-home">← INÍCIO</button>
+      </div>
+
+      <div class="blocks-grid" id="blocks-grid"></div>
+    </section>
+
+    <!-- TELA 4: SLIDES DO BLOCO -->
+    <section id="screen-slides" class="screen">
+      <div class="slide-topbar">
+        <button class="btn-outline" id="btn-back-menu">← VOLTAR AOS BLOCOS</button>
+        <div class="slide-dots" id="slide-dots"></div>
+        <span class="nav-status slide-counter-clean" id="slide-counter">1 / 3</span>
+      </div>
+
+      <article class="slide-stage" id="slide-stage">
+        <div>
+          <span class="slide-tag" id="slide-tag">BLOCO 01 • SLIDE 01</span>
+          <h2 class="slide-heading" id="slide-heading"></h2>
+          <p class="slide-body" id="slide-body"></p>
+          <ul class="slide-points" id="slide-points"></ul>
+        </div>
+        <div class="slide-visual-box" id="slide-visual"></div>
+      </article>
+
+      <!-- slide com duas partes (usado quando dois slides foram unidos) -->
+      <article class="slide-stage slide-stage-multi" id="slide-stage-multi" hidden>
+        <span class="slide-tag" id="slide-tag-multi"></span>
+        <div class="slide-parts" id="slide-parts"></div>
+      </article>
+
+      <div class="slide-controls">
+        <button class="btn-outline" id="btn-prev-slide">← ANTERIOR</button>
+        <button class="btn-primary-vr" id="btn-next-slide">PRÓXIMO SLIDE →</button>
+      </div>
+    </section>
+
+    <!-- TELA 5: AGRADECIMENTO -->
+    <section id="screen-thanks" class="screen">
+      <div class="thanks-card">
+        <div class="thanks-vr" aria-hidden="true">
+          <svg class="vr-defs" width="0" height="0" focusable="false">
+            <defs>
+              <linearGradient id="vrHeadGradT" x1="0" y1="0" x2="200" y2="120" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" style="stop-color:var(--accent-cyan)"/>
+                <stop offset="100%" style="stop-color:var(--accent-purple)"/>
+              </linearGradient>
+              <g id="vr-headset-t" fill="none" stroke="url(#vrHeadGradT)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M70 24C70 6 130 6 130 24"/>
+                <rect x="4" y="44" width="22" height="32" rx="9"/>
+                <rect x="174" y="44" width="22" height="32" rx="9"/>
+                <path d="M52 24H148A28 28 0 0 1 176 52V70A28 28 0 0 1 148 98H124C118 98 113 87 100 87C87 87 82 98 76 98H52A28 28 0 0 1 24 70V52A28 28 0 0 1 52 24Z"/>
+                <circle cx="64" cy="60" r="19"/>
+                <circle cx="136" cy="60" r="19"/>
+                <circle cx="64" cy="60" r="8"/>
+                <circle cx="136" cy="60" r="8"/>
+                <path d="M100 33v.01"/>
+              </g>
+            </defs>
+          </svg>
+          <div class="vr-scene"><div class="vr-spin"><svg class="vr-layer" viewBox="0 0 200 120" style="--z:-4"><use href="#vr-headset-t"/></svg><svg class="vr-layer" viewBox="0 0 200 120" style="--z:-3"><use href="#vr-headset-t"/></svg><svg class="vr-layer" viewBox="0 0 200 120" style="--z:-2"><use href="#vr-headset-t"/></svg><svg class="vr-layer" viewBox="0 0 200 120" style="--z:-1"><use href="#vr-headset-t"/></svg><svg class="vr-layer" viewBox="0 0 200 120" style="--z:0"><use href="#vr-headset-t"/></svg><svg class="vr-layer" viewBox="0 0 200 120" style="--z:1"><use href="#vr-headset-t"/></svg><svg class="vr-layer" viewBox="0 0 200 120" style="--z:2"><use href="#vr-headset-t"/></svg><svg class="vr-layer" viewBox="0 0 200 120" style="--z:3"><use href="#vr-headset-t"/></svg><svg class="vr-layer" viewBox="0 0 200 120" style="--z:4"><use href="#vr-headset-t"/></svg></div></div>
+          <div class="vr-floor"></div>
+        </div>
+        <h2 class="thanks-title">OBRIGADO PELA ATENÇÃO!</h2>
+        <p class="thanks-text"><strong>Participantes:</strong> Davi Tavares, Kauan Willian, Maycon Ferreira, Natália Simões, Rayanne Rodrigues, Vitória Carvalho e Yara Carolina.</p>
+        <button class="btn-primary-vr" id="btn-thanks-home">VOLTAR AO INÍCIO</button>
+      </div>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+  <script src="orbit.js"></script>
+</body>
+</html>
